@@ -85,7 +85,7 @@ export default function Stupo() {
                                 handleSave();
                             }}
                         >
-                            <div className="flex flex-row gap-4 pb-1 md:justify-start items-center">
+                            <div className="flex flex-row gap-2 pb-1 md:justify-start items-center">
                                 <GraduationCap className="text-flag-red w-8 h-8 stroke-1.5" />
                                 <h1 className="text-xl font-bold">Studien- und Prüfungsordnung</h1>
                             </div>

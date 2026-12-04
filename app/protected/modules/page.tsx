@@ -6,8 +6,8 @@ export default async function ModulesPage() {
   const studiengangId = await getUserStudiengangId();
 
   return (
-    <section className="flex flex-col gap-6 px-4 py-4 sm:px-6 lg:px-8">
-      <header className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+    <section className="flex flex-col gap-6 px-2 py-4 sm:px-6 lg:px-8">
+      <header className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
         <div className="w-full text-left">
           <h1 className="text-2xl font-bold sm:text-3xl">Modulkatalog</h1>
           <p className="mt-1 text-sm text-muted-foreground sm:text-base">
@@ -18,7 +18,7 @@ export default async function ModulesPage() {
         <CustomModulButton />
       </header>
 
-      <div className="rounded-2xl border border-border bg-white p-4 dark:bg-card sm:p-5 lg:p-6">
+      <div className="rounded-2xl border border-border bg-white p-2 dark:bg-card sm:p-5 lg:p-6">
         {studiengangId ? (
           <ModulsucheWrapper studiengangId={studiengangId} />
         ) : (

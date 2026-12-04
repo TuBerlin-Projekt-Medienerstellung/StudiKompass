@@ -67,13 +67,13 @@ export async function ladeBewertungenAction(modulName: string): Promise<Bewertun
     // Usernamen der Bewertenden nachladen (kein direkter FK bewertung -> profiles,
     // daher zweite Abfrage statt Join)
     const userIds = [...new Set(rows.map((row) => row.user_id))];
-    const {data: profiles} = await supabase
-        .from("profiles")
+    const {data: public_profiles} = await supabase
+        .from("public_profiles")
         .select("id, username")
         .in("id", userIds);
 
     const namen = new Map<string, string>(
-        (profiles ?? []).map((p: { id: string; username: string | null }) => [p.id, p.username ?? "Anonym"])
+        (public_profiles ?? []).map((p: { id: string; username: string | null }) => [p.id, p.username ?? "Anonym"])
     );
 
     return rows.map((row) => zuBewertung(row, namen.get(row.user_id) ?? "Anonym", row.user_id === user.id));

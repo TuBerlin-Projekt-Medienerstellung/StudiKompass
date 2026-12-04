@@ -13,12 +13,12 @@ export default function Loading() {
         <section
             role="status"
             aria-label="Modulkatalog wird geladen"
-            className="flex flex-col gap-6 px-4 py-4 sm:px-6 lg:px-8 animate-pulse"
+            className="flex flex-col gap-6 px-2 py-4 sm:px-6 lg:px-8 animate-pulse"
         >
             <span className="sr-only">Der Modulkatalog lädt...</span>
 
             {/* Kopfbereich: Titel/Untertitel links, Button rechts */}
-            <header className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+            <header className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
                 <div className="w-full space-y-2">
                     <Skeleton className="h-8 w-56"/>
                     <Skeleton className="h-5 w-72"/>
@@ -27,8 +27,8 @@ export default function Loading() {
                 <Skeleton className="h-11 w-full shrink-0 rounded-2xl md:w-52"/>
             </header>
 
-            <div className="rounded-2xl border border-border bg-white p-4 dark:bg-card sm:p-5 lg:p-6">
-                <div className="flex flex-col gap-4">
+            <div className="rounded-2xl border border-border bg-white p-2 dark:bg-card sm:p-5 lg:p-6">
+                <div className="flex flex-col gap-2">
                     {/* Umschalter "Erweiterte Suche" */}
                     <div className="flex w-full md:justify-end">
                         <Skeleton className="h-11 w-full rounded-2xl md:w-72"/>
@@ -42,11 +42,11 @@ export default function Loading() {
                     </div>
 
                     {/* Andeutung der Modulliste */}
-                    <div className="flex flex-col gap-4 pt-2">
+                    <div className="flex flex-col gap-2 pt-2">
                         {[0, 1, 2].map((i) => (
                             <div
                                 key={i}
-                                className="w-full rounded-xl border-y-2 border-x-4 border-border px-4 py-4 sm:px-6"
+                                className="w-full rounded-xl border-y-2 border-x-2 border-border px-2 py-4 sm:px-6"
                             >
                                 <div className="flex items-start justify-between gap-3">
                                     <div className="flex min-w-0 flex-1 gap-3">

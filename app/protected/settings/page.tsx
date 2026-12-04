@@ -8,8 +8,8 @@ import Stupo from "@/components/stupo_wahl"
 import Link from "next/link";
 export default function SettingsPage() {
     return (
-        <div className="flex min-h-full flex-col px-4 py-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col gap-4">
+        <div className="flex min-h-full flex-col px-2 py-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col gap-2">
                 <div>
                     <h1 className="text-2xl font-bold sm:text-3xl">Einstellungen</h1>
                     <p className="mt-1 text-sm text-muted-foreground sm:text-base">

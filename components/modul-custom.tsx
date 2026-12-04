@@ -97,7 +97,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                 semesterId
             );
 
-            console.log('Erstellte Modul-ID:', modulId);
+            //console.log('Erstellte Modul-ID:', modulId);
             onClose();
         } catch (err) {
             console.error('Fehler beim Speichern:', err);
@@ -159,7 +159,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                     {mode === "modul" ? (
                         <>
                             {/** Modulname */}
-                            <div className="flex rounded-lg border-x-2 border-y-2 border-border bg-white px-4 py-3 dark:bg-[#24112f]">
+                            <div className="flex rounded-lg border-x-2 border-y-2 border-border bg-white px-2 py-3 dark:bg-[#24112f]">
                                 <input
                                     className="w-full bg-transparent text-gray-900 outline-none placeholder:text-gray-400 dark:text-white dark:placeholder:text-gray-500"
                                     placeholder="Wie heißt dein Modul?"
@@ -173,7 +173,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                             {/** Prüfungsform */}
                             <div className='flex gap-2 flex-col'>
                                 <p className='font-bold text-[14px]'>Prüfungsform</p>
-                                <div className="flex rounded-lg border-x-2 border-y-2 border-border bg-white px-4 py-3 dark:bg-[#24112f]">
+                                <div className="flex rounded-lg border-x-2 border-y-2 border-border bg-white px-2 py-3 dark:bg-[#24112f]">
                                     <input
                                         className="w-full bg-transparent text-gray-900 outline-none placeholder:text-gray-400 dark:text-white dark:placeholder:text-gray-500"
                                         placeholder="Wie wird das Modul geprüft?"
@@ -189,7 +189,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                                 {/** ECTS */}
                                 <div>
                                     <p className='font-bold text-[14px]'>ECTS</p>
-                                    <div className='flex px-4 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between'>
+                                    <div className='flex px-2 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between'>
                                         <input
                                             className="flex-1 w-full appearance-none bg-transparent leading-none text-gray-900 outline-none dark:text-white"
                                             type='number'
@@ -204,7 +204,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                                 {/** turnus */}
                                 <div>
                                     <p className='flex-1 font-bold text-[14px]'>Semester</p>
-                                    <div className='flex px-4 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between bg-white dark:bg-[#24112f]'>
+                                    <div className='flex px-2 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between bg-white dark:bg-[#24112f]'>
                                         <select
                                             value={formData.turnus}
                                             onChange={(e) =>
@@ -222,7 +222,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                                 {/** Modulart */}
                                 <div>
                                     <p className='flex-1 font-bold text-[14px]'>Modulart</p>
-                                    <div className='flex px-4 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between bg-white dark:bg-[#24112f]'>
+                                    <div className='flex px-2 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between bg-white dark:bg-[#24112f]'>
                                         <select
                                             value={formData.bereichspfad}
                                             onChange={(e) =>
@@ -240,7 +240,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                                 {/** benotet */}
                                 <div>
                                     <p className='font-bold text-[14px]'>benotet?</p>
-                                    <div className='flex px-4 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between bg-white dark:bg-[#24112f]'>
+                                    <div className='flex px-2 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between bg-white dark:bg-[#24112f]'>
                                         <select
                                             value={formData.benotet === null ? "" : String(formData.benotet)}
                                             onChange={(e) =>
@@ -261,7 +261,7 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                             {/** Beschreibung */}
                             <div className='flex gap-2 flex-col'>
                                 <p className='font-bold text-[14px]'>Beschreibung</p>
-                                <div className="flex rounded-lg border-x-2 border-y-2 border-border bg-white px-4 py-3 dark:bg-[#24112f]">
+                                <div className="flex rounded-lg border-x-2 border-y-2 border-border bg-white px-2 py-3 dark:bg-[#24112f]">
                                     <input
                                         className="w-full bg-transparent text-gray-900 outline-none placeholder:text-gray-400 dark:text-white dark:placeholder:text-gray-500"
                                         placeholder="Hier kannst du dein Modul beschreiben"
@@ -281,14 +281,14 @@ export default function ModulCustom({ isOpen, onClose }: Props) {
                     <div className='flex gap-2 flex-col md:flex-row items-center self-stretch'>
                         <button
                             onClick={onClose}
-                            className="flex w-full items-center justify-center rounded-lg border-x-2 border-y-2 border-border bg-white px-4 py-3 font-bold text-gray-900 dark:bg-[#24112f] dark:text-white md:w-1/3">
+                            className="flex w-full items-center justify-center rounded-lg border-x-2 border-y-2 border-border bg-white px-2 py-3 font-bold text-gray-900 dark:bg-[#24112f] dark:text-white md:w-1/3">
                             abbrechen
                         </button>
 
                         <div className='w-full md:w-2/3 flex flex-col gap-2'>
                             <button
                                 disabled={!istEingabeVollstaendig()}
-                                className={`flex px-4 py-3 rounded-lg bg-violet-ray text-white w-full items-center justify-center ${
+                                className={`flex px-2 py-3 rounded-lg bg-violet-ray text-white w-full items-center justify-center ${
                                     !istEingabeVollstaendig() ? 'opacity-50 cursor-not-allowed' : ''
                                 }`}
                                 onClick={() => setPlannerOpen(!plannerOpen)}>

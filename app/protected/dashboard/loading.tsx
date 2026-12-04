@@ -12,7 +12,7 @@ export default function Loading() {
         <div
             role="status"
             aria-label="Dashboard wird geladen"
-            className="space-y-6 px-4 py-4 sm:px-6 lg:px-8 animate-pulse"
+            className="space-y-6 px-2 py-4 sm:px-6 lg:px-8 animate-pulse"
         >
             <span className="sr-only">Dein Dashboard lädt...</span>
 
@@ -23,11 +23,11 @@ export default function Loading() {
             </div>
 
             {/* Vier Kennzahlen-Karten */}
-            <section className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+            <section className="grid grid-cols-1 gap-2 md:grid-cols-2 xl:grid-cols-4">
                 {/* Gesamtfortschritt: behaelt die rote Markenfarbe, damit der
                     Uebergang zur fertigen Seite ruhiger wirkt */}
-                <div className="rounded-2xl bg-flag-red p-4">
-                    <div className="flex items-center justify-between gap-4">
+                <div className="rounded-2xl bg-flag-red p-2">
+                    <div className="flex items-center justify-between gap-2">
                         <div className="h-6 w-6 rounded-md bg-white/30"/>
                         <div className="h-8 w-20 rounded-md bg-white/30"/>
                     </div>
@@ -43,7 +43,7 @@ export default function Loading() {
                         key={i}
                         className="rounded-2xl border border-border bg-card p-5 flex flex-col justify-center"
                     >
-                        <div className="flex items-center justify-between gap-4">
+                        <div className="flex items-center justify-between gap-2">
                             <Skeleton className="h-6 w-6"/>
                             <div className="flex flex-col gap-2">
                                 <Skeleton className="h-6 w-16"/>
@@ -56,7 +56,7 @@ export default function Loading() {
             </section>
 
             {/* Aktuelles Semester */}
-            <section className="rounded-2xl border border-border p-4 bg-card sm:p-5">
+            <section className="rounded-2xl border border-border p-2 bg-card sm:p-5">
                 <div className="mb-5 flex items-center justify-between">
                     <Skeleton className="h-6 w-48"/>
                     <Skeleton className="h-4 w-16"/>
@@ -66,7 +66,7 @@ export default function Loading() {
                     {[0, 1, 2].map((i) => (
                         <div
                             key={i}
-                            className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-4 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-start"
+                            className="flex flex-col gap-2 rounded-2xl border border-border bg-card p-2 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-start"
                         >
                             <div className="space-y-2">
                                 <Skeleton className="h-5 w-40"/>
@@ -83,7 +83,7 @@ export default function Loading() {
             </section>
 
             {/* Meilensteine */}
-            <section className="rounded-2xl border border-border p-4 flex flex-col justify-center bg-card sm:p-5">
+            <section className="rounded-2xl border border-border p-2 flex flex-col justify-center bg-card sm:p-5">
                 <div className="mb-5">
                     <div className="flex items-center gap-2">
                         <Skeleton className="h-6 w-6"/>
@@ -92,7 +92,7 @@ export default function Loading() {
 
                     <div className="mt-4 space-y-3">
                         {[0, 1].map((i) => (
-                            <div key={i} className="rounded-2xl border border-border bg-card p-4">
+                            <div key={i} className="rounded-2xl border border-border bg-card p-2">
                                 <div className="mb-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                                     <div className="flex min-w-0 items-center gap-3">
                                         <Skeleton className="h-5 w-5 rounded-full"/>

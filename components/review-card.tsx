@@ -37,9 +37,9 @@ const ReviewCard = ({bewertung, onLoeschen}: ReviewCardProps) => {
         }
     };
     return (
-        <div className="border border-gray-200 rounded-xl p-5 flex flex-col gap-3">
-            <div className="flex justify-between items-start gap-3">
-                <div className="flex gap-3 items-center">
+        <div className="border border-gray-200 rounded-xl p-4 sm:p-5 flex flex-col gap-3">
+            <div className="flex flex-wrap-reverse justify-between items-start gap-x-3 gap-y-2">
+                <div className="flex gap-3 items-center min-w-0">
                     <div
                         className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-semibold shrink-0 ${avatarFarbe(
                             bewertung.name
@@ -47,11 +47,13 @@ const ReviewCard = ({bewertung, onLoeschen}: ReviewCardProps) => {
                     >
                         {bewertung.initialen}
                     </div>
-                    <div className="flex flex-col">
-                        <span className="font-semibold text-sm">{bewertung.name}</span>
-                        <span className="text-xs text-gray-400">
-                            {bewertung.semester} · {bewertung.datum}
-                        </span>
+                    <div className="flex flex-col min-w-0">
+                        <span className="font-semibold text-sm truncate">{bewertung.name}</span>
+                        <div className="flex flex-wrap items-center gap-x-1.5 text-xs text-gray-400 whitespace-nowrap">
+                            <span>{bewertung.semester}</span>
+                            <span aria-hidden="true">·</span>
+                            <span className="whitespace-nowrap">{bewertung.datum}</span>
+                        </div>
                     </div>
                 </div>
                 <div className="flex items-center gap-1.5 text-sm font-semibold shrink-0">
@@ -71,7 +73,7 @@ const ReviewCard = ({bewertung, onLoeschen}: ReviewCardProps) => {
 
             <p className="text-sm opacity-80">{bewertung.kommentar}</p>
 
-            <div className="flex items-center gap-4 text-xs text-gray-400">
+            <div className="flex items-center gap-2 text-xs text-gray-400">
                 <button className="flex items-center gap-1.5 hover:text-gray-600 transition-colors">
                     <ThumbsUp size={14}/>
                     Hilfreich ({bewertung.hilfreich})

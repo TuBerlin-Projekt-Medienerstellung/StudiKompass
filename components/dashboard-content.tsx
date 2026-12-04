@@ -105,7 +105,7 @@ export default function DashboardContent({
         <>
             {showAnyOverviewCard && (
                 <section
-                    className="grid gap-4"
+                    className="grid gap-2"
                     style={{
                         gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
                     }}
@@ -130,7 +130,7 @@ export default function DashboardContent({
                 naechstesSemesterModule}
 
             {showAnyMilestone && (
-                <section className="rounded-2xl border border-border bg-card p-4 sm:p-5">
+                <section className="rounded-2xl border border-border bg-card p-2 sm:p-5">
                     <div className="mb-5 flex items-center gap-2">
                         <TrendingUp className="h-6 w-6 text-flag-red" />
                         <h2 className="text-xl font-bold">Meilensteine</h2>

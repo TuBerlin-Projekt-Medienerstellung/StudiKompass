@@ -177,9 +177,9 @@ export default function AdminPage() {
   if (!isAuthorized) return <AccessDenied />;
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', width: '100%' }}>
       <h1 className="text-2xl font-bold">Admin Access</h1>
-      <div className="w-5/6 flex flex-col gap-3">
+      <div className="w-full flex flex-col gap-3">
         <h2 className="text-lg font-bold">Gemeldete Bewertungen ({reports.length})</h2>
 
         {reports.length === 0 ? (
@@ -187,12 +187,11 @@ export default function AdminPage() {
         ) : (
           <div className="flex flex-col gap-3">
             {reports.map((report) => (
-              <div key={report.id} className="border border-neutral-800 bg-neutral-900 text-white p-4 rounded-lg flex flex-col gap-2">
+              <div key={report.id} className="border border-neutral-800 bg-neutral-900 text-white p-2 rounded-lg flex flex-col gap-2">
                 
-                <div className="flex justify-between items-center text-xs text-gray-400">
-                  <span>Autor: <strong className="text-gray-200">{report.bewertung?.profiles?.username ?? "Unbekannt"}</strong>{report.bewertung?.email ? ` · ${report.bewertung.email}` : ""}</span>
-                  <span>{new Date(report.created_at).toLocaleDateString()}</span>
-                  <span>Strikes: <strong className="text-gray-200">{report.bewertung?.profiles?.reports ?? "Unbekannt"}</strong></span>
+                <div className="flex justify-between items-start text-xs text-gray-400">
+                  <span> Autor: <strong className="text-gray-200">{report.bewertung?.profiles?.username ?? "Unbekannt"}</strong> · {new Date(report.created_at).toLocaleDateString()}{report.bewertung?.email ? ` · ${report.bewertung.email}` : ""} </span>
+                  <span className="shrink-0">Strikes: <strong className="text-gray-200">{report.bewertung?.profiles?.reports ?? "Unbekannt"}</strong></span>
                 </div>
                 
                 <p className="text-sm italic bg-neutral-800 p-2.5 rounded text-gray-300 border-l-2 border-red-500">
@@ -225,14 +224,14 @@ export default function AdminPage() {
       <button
         onClick={handleRunScript}
         disabled={isLoading}
-        className={`transition-colors font-semibold text-black px-4 py-2 rounded-lg w-5/6 ${
+        className={`transition-colors font-semibold text-black px-2 py-2 rounded-lg w-full ${
           isLoading ? "bg-gray-400 cursor-not-allowed" : "bg-green-500 hover:bg-green-600"
         }`}
       >
         {isLoading ? "Workflow Triggered..." : "Start Database backup"}
       </button>
 
-      <div className="bg-neutral-900 text-white p-4 rounded-lg w-5/6 font-mono text-sm max-h-96 overflow-y-auto">
+      <div className="bg-neutral-900 text-white p-2 rounded-lg w-full font-mono text-sm max-h-96 overflow-y-auto">
         <h3 className="font-bold mb-2 border-b border-gray-700 pb-1 text-gray-400">
           {isLoading ? "Live Execution History" : "Recent Execution Logs"}
         </h3>

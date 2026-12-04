@@ -24,10 +24,10 @@ const Footer = () => {
 
     return (
         <section
-            className="bg-zinc-800 dark:bg-zinc-950 flex flex-col gap-10 w-full py-10 px-4 md:px-30 min-h-fit text-white relative">
+            className="bg-zinc-800 dark:bg-zinc-950 flex flex-col gap-10 w-full py-10 px-2 md:px-30 min-h-fit text-white relative">
             <div className="flex flex-col md:flex-row gap-8 md:gap-0 justify-between">
-                <div className="flex flex-col w-full md:w-96 gap-4">
-                    <div className="flex flex-row items-center gap-4">
+                <div className="flex flex-col w-full md:w-96 gap-2">
+                    <div className="flex flex-row items-center gap-2">
                         <div className="relative size-14">
                             <Image src="/logo/Compass-light.svg" alt="logo" fill/>
                         </div>
@@ -73,7 +73,7 @@ const Footer = () => {
             {/*Line*/}
             <div className="h-0.5 w-full bg-background dark:bg-white my-4 opacity-70 dark:opacity-20"/>
 
-            <div className="flex flex-col md:flex-row gap-4 md:gap-0 justify-between items-center">
+            <div className="flex flex-col md:flex-row gap-2 md:gap-0 justify-between items-center">
                 <div className="flex flex-row gap-3 items-center">
                     <p>Made with</p>
                     <Heart className="text-flag-red shrink-0"/>
@@ -87,7 +87,7 @@ const Footer = () => {
             {/* IMPRESSUM POPUP */}
             {isImpressumOpen && (
                 <div
-                    className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4 text-zinc-900 dark:text-zinc-100"
+                    className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-2 text-zinc-900 dark:text-zinc-100"
                     onClick={() => setIsImpressumOpen(false)}>
 
                     <div
@@ -113,7 +113,7 @@ const Footer = () => {
                             </h2>
 
                             <h3 className="font-semibold mb-2">Entwicklungsteam</h3>
-                            <div className="grid grid-cols-2 gap-4 mb-6">
+                            <div className="grid grid-cols-2 gap-2 mb-6">
                                 {team.map((person) => (
                                     <div key={person.name}>
                                         <p className="font-semibold text-sm">{person.name}</p>
@@ -172,7 +172,7 @@ const Footer = () => {
                             </p>
                         </div>
 
-                        <div className="p-4 border-t border-zinc-200 dark:border-zinc-800 flex justify-end">
+                        <div className="p-2 border-t border-zinc-200 dark:border-zinc-800 flex justify-end">
                             <button
                                 onClick={() => setIsImpressumOpen(false)}
                                 className="px-5 py-2 bg-flag-red text-white font-bold rounded-xl hover:opacity-90 transition-opacity text-sm cursor-pointer">
@@ -186,7 +186,7 @@ const Footer = () => {
             {/* DATENSCHUTZ POPUP */}
             {isDatenschutzOpen && (
                 <div
-                    className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4 text-zinc-900 dark:text-zinc-100"
+                    className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-2 text-zinc-900 dark:text-zinc-100"
                     onClick={() => setIsDatenschutzOpen(false)}>
 
                     <div
@@ -239,7 +239,7 @@ const Footer = () => {
                             </p>
                         </div>
 
-                        <div className="p-4 border-t border-zinc-200 dark:border-zinc-800 flex justify-end">
+                        <div className="p-2 border-t border-zinc-200 dark:border-zinc-800 flex justify-end">
                             <button
                                 onClick={() => setIsDatenschutzOpen(false)}
                                 className="px-5 py-2 bg-flag-red text-white font-bold rounded-xl hover:opacity-90 transition-opacity text-sm cursor-pointer">
@@ -253,7 +253,7 @@ const Footer = () => {
             {/* AGB POPUP */}
             {isAgbOpen && (
                 <div
-                    className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4 text-zinc-900 dark:text-zinc-100"
+                    className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-2 text-zinc-900 dark:text-zinc-100"
                     onClick={() => setIsAgbOpen(false)}>
                     <div
                         className="relative w-full max-w-2xl max-h-[85vh] bg-white dark:bg-zinc-900 rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-zinc-200 dark:border-zinc-800"
@@ -297,7 +297,7 @@ const Footer = () => {
                             </p>
                         </div>
 
-                        <div className="p-4 border-t border-zinc-200 dark:border-zinc-800 flex justify-end">
+                        <div className="p-2 border-t border-zinc-200 dark:border-zinc-800 flex justify-end">
                             <button
                                 onClick={() => setIsAgbOpen(false)}
                                 className="px-5 py-2 bg-flag-red text-white font-bold rounded-xl hover:opacity-90 transition-opacity text-sm cursor-pointer">

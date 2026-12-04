@@ -89,8 +89,8 @@ export async function ladeModulBasisAction(studiengangId: number): Promise<Modul
     const studiengangDaten = await fetchMoses(`/studiengang/${studiengangId}`);
     const studiengang = studiengangDaten?.data?.[0];
     if (!studiengang) return [];
-    console.log("StudiengangId", studiengangId);
-    console.log("Studiengang Data", studiengang);
+    //console.log("StudiengangId", studiengangId);
+    //console.log("Studiengang Data", studiengang);
 
     const stupoList: MosesRef[] = studiengang.stupoList ?? [];
     if (stupoList.length === 0) return [];
@@ -103,16 +103,16 @@ export async function ladeModulBasisAction(studiengangId: number): Promise<Modul
     // 24544 (2015), 24653: empty, 24652:empty, 37: empty, 6161:full (2013), 16501:full (2014)
     //this means the code should filter via the year in the stupo name
     //should the user have to tell us his Stupo? This also means other filters including other scripts have to have a different mechanism rather than max-search
-    console.log("Stupo id", neuesteStupo);
+    //console.log("Stupo id", neuesteStupo);
     const abbildungListeDaten = await fetchMoses(`/studiengangsabbildung?stupoId=${neuesteStupo.id}`);
     const abbildungRef = abbildungListeDaten?.data?.[0];
     if (!abbildungRef) return [];
-    console.log("abbildungRef for Studiengangabbildung", abbildungRef);
+    //console.log("abbildungRef for Studiengangabbildung", abbildungRef);
 
     const abbildungDetailDaten = await fetchMoses(`/studiengangsabbildung/${abbildungRef.id}`);
     const abbildungDetail = abbildungDetailDaten?.data?.[0];
     if (!abbildungDetail) return [];
-    console.log("studiengangsabbildung Data", abbildungDetail);
+    //console.log("studiengangsabbildung Data", abbildungDetail);
 
     let modullisteIds: MosesRef[] = abbildungDetail.modullisteList ?? [];
     let isBologna = false;
@@ -131,7 +131,7 @@ export async function ladeModulBasisAction(studiengangId: number): Promise<Modul
         const modullisteDaten = await fetchMoses(`/modulliste/${neuesteModullisteId}`);
         const aktuelleModulliste = modullisteDaten?.data?.[0];
         if (!aktuelleModulliste) return [];
-        console.log("aktuelleModulliste Data", aktuelleModulliste);
+        //console.log("aktuelleModulliste Data", aktuelleModulliste);
 
 
         const zuordnungen: MosesRef[] = aktuelleModulliste.studiengangszuordnungList ?? [];
@@ -184,7 +184,7 @@ export async function ladeModulBasisAction(studiengangId: number): Promise<Modul
 
             moduleRoh.push(...(batchErgebnisse.filter(Boolean) as ModulBasis[]));
         }
-        console.log("moduleRoh Data", moduleRoh);
+        //console.log("moduleRoh Data", moduleRoh);
 
         return moduleRoh;
     }
@@ -194,7 +194,7 @@ export async function ladeModulBasisAction(studiengangId: number): Promise<Modul
     const aktuelleBolognaListe = bolognaDaten?.data?.[0];
     if (!aktuelleBolognaListe) return [];
 
-    console.log("Aktuelle Bolognamodulliste: ", aktuelleBolognaListe);
+    //console.log("Aktuelle Bolognamodulliste: ", aktuelleBolognaListe);
 
     const gruppenRefs: MosesRef[] = aktuelleBolognaListe.bolognamodulListengruppeList ?? [];
     if (gruppenRefs.length === 0) return [];
@@ -272,7 +272,7 @@ export async function ladeModulBasisAction(studiengangId: number): Promise<Modul
 
         moduleRoh.push(...(batchErgebnisse.filter(Boolean) as ModulBasis[]));
     }
-    console.log("moduleRoh Data", moduleRoh);
+    //console.log("moduleRoh Data", moduleRoh);
 
     return moduleRoh;
 }
@@ -432,7 +432,7 @@ export async function ladeModulBasisByIdsAction(modulDaten: { id: string; name: 
                     // basically for every id I get for every fuse js match I wanna grab the version_id from ../bolognamodul/${id} 
                     const modulRaw = await fetchMoses(`/bolognamodul/${id}`);
                     const versionen = modulRaw?.data?.[0]?.bolognamodulVersionList ?? [];
-                    console.log("Versionen:" ,versionen.length)
+                    //console.log("Versionen:" ,versionen.length)
                     let lp = 0;
                     let semester = "Unbekannt";
 

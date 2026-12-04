@@ -188,7 +188,7 @@ export function UpdateSemesterForm({
     return (
         <div className={cn(className)} {...props}>
             <Card>
-                <CardHeader className="flex flex-row gap-4 pb-4 md:justify-start items-center">
+                <CardHeader className="flex flex-row gap-2 pb-4 md:justify-start items-center">
                     <CalendarDays className="text-flag-red w-8 h-8 stroke-2" />
                     <CardTitle className="text-xl font-bold">Semesterplanung</CardTitle>
                 </CardHeader>
@@ -264,7 +264,7 @@ export function UpdateSemesterForm({
                                                             setIsSuccess(false);
                                                             setError(null);
                                                         }}
-                                                        className="px-4 py-2 cursor-pointer hover:bg-secondary"
+                                                        className="px-2 py-2 cursor-pointer hover:bg-secondary"
                                                     >
                                                         {item.label}
                                                     </li>

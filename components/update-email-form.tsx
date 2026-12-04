@@ -63,7 +63,7 @@ export function UpdateEmailForm({
     return (
         <div className={cn(className)} {...props}>
             <Card>
-                <CardHeader className="flex flex-row gap-4 pb-4 md:justify-start items-center">
+                <CardHeader className="flex flex-row gap-2 pb-4 md:justify-start items-center">
                     <MailOpen className="text-flag-red w-8 h-8 stroke-2"></MailOpen>
                     <CardTitle className="text-xl font-bold">E-Mail zurücksetzen</CardTitle>
                 </CardHeader>
@@ -72,7 +72,7 @@ export function UpdateEmailForm({
                         Bitte gib die neue E-Mail Adresse ein.
                     </CardDescription>
                     {isSuccess ? (
-                        <div className="flex flex-col gap-4">
+                        <div className="flex flex-col gap-2">
                             <p className="text-sm text-mint-leaf">
                                 Prüfe dein Postfach, um die Änderung zu bestätigen.
                             </p>

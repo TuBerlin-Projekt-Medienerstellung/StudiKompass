@@ -15,7 +15,7 @@ import Skeleton from "@/components/ui/skeleton";
 // Eingeklappte Modulzeile innerhalb einer Semesterkarte
 function ModulZeile() {
     return (
-        <div className="px-6 py-4 rounded-2xl border-x-4 border-y-2 border-flag-red/40 flex flex-col gap-2 bg-card">
+        <div className="px-6 py-4 rounded-2xl border-x-2 border-y-2 border-flag-red/40 flex flex-col gap-2 bg-card">
             <div className="flex w-full items-start gap-3">
                 {/* Drag-Handle */}
                 <Skeleton className="mt-1 h-5 w-5 shrink-0"/>
@@ -38,7 +38,7 @@ function ModulZeile() {
 // Eine Semesterkarte mit variabler Anzahl an Modulen
 function SemesterKarte({module}: { module: number }) {
     return (
-        <div className="border-2 rounded-2xl p-4 gap-4 flex flex-col bg-card">
+        <div className="border-2 rounded-2xl p-2 gap-2 flex flex-col bg-card">
             <header className="flex justify-between">
                 <div className="space-y-2">
                     <Skeleton className="h-6 w-44"/>
@@ -65,7 +65,7 @@ const PlannerSkeleton = () => {
         <section
             role="status"
             aria-label="Studienplaner wird geladen"
-            className="flex flex-col gap-4 p-4 md:p-6 animate-pulse"
+            className="flex flex-col gap-2 p-2 md:p-6 animate-pulse"
         >
             <span className="sr-only">Dein Studienplaner lädt...</span>
 
@@ -83,7 +83,7 @@ const PlannerSkeleton = () => {
             </div>
 
             {/* Buttons: Semester hinzufuegen / entfernen */}
-            <div className="flex flex-col gap-4 md:flex-row">
+            <div className="flex flex-col gap-2 md:flex-row">
                 <Skeleton className="h-14 w-full rounded-2xl md:w-5/6"/>
                 <Skeleton className="h-14 w-full rounded-2xl md:w-1/6"/>
             </div>

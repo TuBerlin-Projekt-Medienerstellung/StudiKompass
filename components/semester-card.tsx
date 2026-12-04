@@ -29,7 +29,7 @@ const SemesterCard = ({ semester, module, onClick, proWoche, onToggleAufwand, on
         <div
             ref={setNodeRef}
             onClick={onClick}
-            className="border-2 rounded-2xl p-4 gap-4 flex flex-col cursor-pointer bg-card"
+            className="border-2 rounded-2xl p-2 gap-2 flex flex-col cursor-pointer bg-card"
         >
             <header className="flex justify-between">
                 <div>

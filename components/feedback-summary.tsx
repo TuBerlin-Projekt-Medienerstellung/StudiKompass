@@ -24,7 +24,7 @@ const FeedbackSummary = ({
                              kategorieDurchschnitt,
                          }: FeedbackSummaryProps) => {
     return (
-        <div className="flex gap-4 md:flex-row flex-col">
+        <div className="flex gap-2 md:flex-row flex-col">
             <div className="bg-[#161A23] rounded-2xl p-5 w-full md:w-2/5 flex flex-col">
                 <div className="flex items-end gap-3">
                     <span className="text-4xl font-bold text-white">{gesamtScore.toFixed(1)}</span>
