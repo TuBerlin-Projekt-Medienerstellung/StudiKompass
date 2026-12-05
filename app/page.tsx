@@ -46,7 +46,7 @@ export default function Home() {
                     <ThemeSwitcher/>
                 </div>
                 <div className="h-8 md:h-11"/>
-                <div className="text-center max-w-3xl space-y-8 z-50">
+                <div className="text-center max-w-5xl space-y-8 z-50">
                     {/*Title*/}
                     <h1 className="flex flex-row gap-2 md:gap-6 w-full items-center">
                         <div className="relative flex size-16 md:size-24 shrink-0">
@@ -68,7 +68,7 @@ export default function Home() {
                         <h2 className="flex flex-row justify-start gap-[0.1em] text-5xl sm:text-6xl lg:text-8xl xl:text-9xl relative z-10 pointer-events-none w-full">
                             Dein
                             <span
-                                className="slide !ml-0 !pl-0 inline-block pt-0 h-[1.12em] md:translate-y-1 translate-y-0 overflow-hidden">
+                                className="slide !ml-0 !pl-0 inline-block pt-0 h-[1.12em] md:translate-y-1 translate-y-0 overflow-hidden lg:shrink-0">
                                 <span className="wrapper text-flag-red font-bold">
                             {words.map((word, index) => (
                                 <span key={index} className="flex items-center md:gap-3 gap-1 pb-2">

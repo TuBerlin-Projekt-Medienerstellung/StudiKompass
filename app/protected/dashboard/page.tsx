@@ -92,10 +92,10 @@ export default async function DashboardPage() {
             .select("ects, note, gewichtung, benotet, abgeschlossen")
             .eq("user_id", user.id)
         : {data: []};
-        console.log(notenModule);
+        //console.log(notenModule);
 
     const gesamtschnitt = berechneGesamtschnitt(notenModule ?? []);
-    console.log("Gesamtschnitt:", gesamtschnitt);
+    //console.log("Gesamtschnitt:", gesamtschnitt);
     const urteil = berechneUrteil(gesamtschnitt);
 
     const {data: profile} = user

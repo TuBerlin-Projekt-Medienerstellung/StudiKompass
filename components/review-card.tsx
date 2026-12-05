@@ -37,7 +37,7 @@ const ReviewCard = ({bewertung, onLoeschen}: ReviewCardProps) => {
         }
     };
     return (
-        <div className="border border-gray-200 rounded-xl p-4 sm:p-5 flex flex-col gap-3">
+        <div className="border border-gray-200 rounded-xl p-2 sm:p-5 flex flex-col gap-3">
             <div className="flex flex-wrap-reverse justify-between items-start gap-x-3 gap-y-2">
                 <div className="flex gap-3 items-center min-w-0">
                     <div
