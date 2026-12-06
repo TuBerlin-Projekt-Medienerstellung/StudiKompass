@@ -133,7 +133,6 @@ export async function loescheBewertungAction(bewertungId: string): Promise<void>
 
     if (error) {
         console.error("Fehler beim Löschen der Bewertung:", error);
-        throw error;
     }
 }
 
@@ -151,7 +150,7 @@ export async function reportReviewAction(reviewId: string) {
     .single();
 
   if (existing) {
-    throw new Error("Du hast diesen Beitrag bereits gemeldet");
+    return {success:false, error:"Du hast diesen Beitrag bereits gemeldet"};
   }
 
   const { error } = await supabase
@@ -162,9 +161,9 @@ export async function reportReviewAction(reviewId: string) {
     });
 
   if (error?.code === "23505") {
-    throw new Error("Du hast diesen Beitrag bereits gemeldet");
+    return{success: false, error :"Du hast diesen Beitrag bereits gemeldet"};
   }
-  if (error) throw new Error("Fehler beim Melden: " + error.message);
+  if (error) return{success: false, error :"Fehler beim Melden: " + error.message};
 
   return { success: true };
 }
