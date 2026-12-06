@@ -10,6 +10,8 @@ const withPWA= withPWAInit({
 });
 const nextConfig: NextConfig = {
     agentRules: false,
+    experimental: {
+        agentUpgrade: false},
     async headers() {
         return [
             {

@@ -27,7 +27,8 @@ const ReviewCard = ({bewertung, onLoeschen}: ReviewCardProps) => {
 
         setMeldetLaden(true);
         try {
-            await reportReviewAction(bewertung.id);
+            const result = await reportReviewAction(bewertung.id);
+            if (!result.success){alert(result.error || "Fehler beim Melden."); return;}
             setGemeldet(true);
             alert("Vielen Dank! Der Beitrag wurde an das Admin-Team gemeldet.");
         } catch (error: any) {
