@@ -163,14 +163,14 @@ function SettingsGroup({
     onToggle: (key: keyof DashboardSettingsState) => void;
 }) {
     return (
-        <div className="rounded-xl border border-border p-4">
+        <div className="rounded-xl border border-border p-2">
             <h3 className="mb-4 text-lg font-semibold">{title}</h3>
 
             <div className="space-y-3">
                 {items.map((item) => (
                     <label
                         key={item.key}
-                        className="flex items-center justify-between gap-4"
+                        className="flex items-center justify-between gap-2"
                     >
                         <span>{item.label}</span>
 

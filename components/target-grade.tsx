@@ -116,7 +116,7 @@ export default function TargetGradeInput({
                     type="button"
                     onClick={handleSave}
                     disabled={isSaving}
-                    className="rounded-lg bg-flag-red px-4 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
+                    className="rounded-lg bg-flag-red px-2 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
                 >
                     {isSaving ? "Speichert …" : "Speichern"}
                 </button>

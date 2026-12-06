@@ -41,14 +41,14 @@ export default function Home() {
             {/*    </header>*/}
             {/*</div>*/}
 
-            <section className="relative z-10 p-4 md:p-15 w-full">
-                <div className="absolute right-4 top-4 z-50 md:right-8 md:top-8">
+            <section className="relative z-10 p-2 md:p-15 w-full">
+                <div className="absolute right-4 top-2 z-50 md:right-8 md:top-8">
                     <ThemeSwitcher/>
                 </div>
                 <div className="h-8 md:h-11"/>
-                <div className="text-center max-w-3xl space-y-8 z-50">
+                <div className="text-center max-w-5xl space-y-8 z-50">
                     {/*Title*/}
-                    <h1 className="flex flex-row gap-4 md:gap-6 w-full items-center">
+                    <h1 className="flex flex-row gap-2 md:gap-6 w-full items-center">
                         <div className="relative flex size-16 md:size-24 shrink-0">
                             <Image alt="logo" fill src="/logo/Compass-dark.svg" className="dark:hidden"/>
                             <Image alt="logo" fill src="/logo/Compass-light.svg" className="hidden dark:block"/>
@@ -65,10 +65,10 @@ export default function Home() {
                     </h1>
 
                     <div className="relative w-full">
-                        <h2 className="flex flex-row justify-start md:text-9xl text-6xl relative z-10 pointer-events-none w-full">
+                        <h2 className="flex flex-row justify-start gap-[0.1em] text-5xl sm:text-6xl lg:text-8xl xl:text-9xl relative z-10 pointer-events-none w-full">
                             Dein
                             <span
-                                className="slide absolute -right-1 md:-right-4 pt-0 h-full md:translate-y-1 translate-y-0 overflow-hidden">
+                                className="slide !ml-0 !pl-0 inline-block pt-0 h-[1.12em] md:translate-y-1 translate-y-0 overflow-hidden lg:shrink-0">
                                 <span className="wrapper text-flag-red font-bold">
                             {words.map((word, index) => (
                                 <span key={index} className="flex items-center md:gap-3 gap-1 pb-2">
@@ -92,7 +92,7 @@ export default function Home() {
                     </p>
 
                     {/* Buttons mit Ladeanimation */}
-                    <div className="flex flex-col sm:flex-row items-center justify-start gap-4 pt-4">
+                    <div className="flex flex-col sm:flex-row items-center justify-start gap-2 pt-4">
                         <NavButton
                             href="/auth/login"
                             loadingText="Login..."
@@ -113,7 +113,7 @@ export default function Home() {
 
             </section>
             {/* Vorstellungsvideo */}
-            <section className="relative z-10 w-full px-4 pb-16 md:px-15">
+            <section className="relative z-10 w-full px-2 pb-16 md:px-15">
                 <div className="max-w-3xl space-y-5">
                     <div className="space-y-2">
                         <h2 className="text-3xl font-bold md:text-4xl">

@@ -93,16 +93,16 @@ export default function Settings({refreshKey}: { refreshKey: number }) {
 
     return (
         <div className="w-full flex flex-col gap-7">
-            <div className="rounded-xl border-2 bg-card text-card-foreground shadow-sm p-6 gap-4 w-full">
+            <div className="rounded-xl border-2 bg-card text-card-foreground shadow-sm p-6 gap-2 w-full">
 
                 {/* Profil */}
-                <div className="flex flex-row gap-4 pb-4 md:justify-start items-center w-full">
+                <div className="flex flex-row gap-2 pb-4 md:justify-start items-center w-full">
                     <User className="text-flag-red w-8 h-8 stroke-2"/>
                     <h1 className="text-xl font-bold">Profil</h1>
                 </div>
 
                 <div className="flex flex-col">
-                    <div className="flex flex-row gap-1 md:gap-4 pb-1 justify-start items-center">
+                    <div className="flex flex-row gap-1 md:gap-2 pb-1 justify-start items-center">
 
                         {/* Initialien Avatar / Profilbild */}
                         {profile?.avatar_url ? (

@@ -61,7 +61,7 @@ export default function StudiengangForm({degrees, current}: {
     return (
         <div className="w-full">
             <section className="w-full space-y-8">
-                <div className="rounded-xl border-2 bg-card shadow-sm p-6 gap-4">
+                <div className="rounded-xl border-2 bg-card shadow-sm p-6 gap-2">
                     <form
                         className="space-y-4"
                         onSubmit={(e) => {
@@ -69,7 +69,7 @@ export default function StudiengangForm({degrees, current}: {
                             handleSave();
                         }}
                     >
-                        <div className="flex flex-row gap-4 pb-1 md:justify-start items-center">
+                        <div className="flex flex-row gap-2 pb-1 md:justify-start items-center">
                             <GraduationCap className="text-flag-red w-8 h-8 stroke-1.5"></GraduationCap>
                             <h1 className="text-xl font-bold">Studiengang</h1>
                         </div>
@@ -112,7 +112,7 @@ export default function StudiengangForm({degrees, current}: {
                                                     setError(null)
                                                 }}
 
-                                                className="px-4 py-2 cursor-pointer hover:bg-secondary"
+                                                className="px-2 py-2 cursor-pointer hover:bg-secondary"
                                             >
                                                 {displayName}
                                             </li>

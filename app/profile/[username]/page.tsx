@@ -22,7 +22,7 @@ export default async function PublicProfilePage({params}: {params: Promise<{ use
     } = await supabase.auth.getUser()
 
     return (
-        <div className="flex flex-col items-center gap-4 p-8">
+        <div className="flex flex-col items-center gap-2 p-8">
 
             {/* Initialien Avatar / Profilbild */}
             {profile?.avatar_url ? (

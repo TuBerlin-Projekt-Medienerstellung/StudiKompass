@@ -57,7 +57,7 @@ const ReviewForm = ({modulName, onAbbrechen, onAbschicken}: ReviewFormProps) => 
     };
 
     return (
-        <div className="border-2 border-flag-red/30 rounded-xl p-5 flex flex-col gap-4">
+        <div className="border-2 border-flag-red/30 rounded-xl p-5 flex flex-col gap-2">
             <h3 className="font-semibold flex items-center gap-2">
                 <span className="text-amber-400">★</span>
                 Deine Bewertung für „{modulName}“
@@ -65,13 +65,13 @@ const ReviewForm = ({modulName, onAbbrechen, onAbschicken}: ReviewFormProps) => 
 
             <div className="grid md:grid-cols-2 gap-3">
                 {kategorieFelder.map(({key, label}) => (
-                    <div key={key} className="bg-[#E3E6EA] dark:bg-[#110529] rounded-lg px-4 py-3 flex items-center justify-between">
+                    <div key={key} className="bg-[#E3E6EA] dark:bg-[#110529] rounded-lg px-2 py-3 flex items-center justify-between">
                         <span className="bg-transparent text-sm">{label}</span>
                         <StarRatingInput value={kategorien[key]} onChange={(wert) => setzeKategorie(key, wert)}
                                          size={18}/>
                     </div>
                 ))}
-                <div className="bg-[#E3E6EA] dark:bg-[#110529] rounded-lg px-4 py-3 flex items-center justify-between">
+                <div className="bg-[#E3E6EA] dark:bg-[#110529] rounded-lg px-2 py-3 flex items-center justify-between">
                     <span className="text-sm">Semester</span>
                     <select
                         value={semester}
@@ -101,14 +101,14 @@ const ReviewForm = ({modulName, onAbbrechen, onAbschicken}: ReviewFormProps) => 
             <div className="flex justify-center gap-1">
                 <button
                     onClick={onAbbrechen}
-                    className="px-4 py-2 rounded-lg text-sm border border-gray-200 hover:bg-gray-50 transition-colors"
+                    className="px-2 py-2 rounded-lg text-sm border border-gray-200 hover:bg-gray-50 transition-colors"
                 >
                     Abbrechen
                 </button>
                 <button
                     onClick={handleAbschicken}
                     disabled={!istGueltig || sendet}
-                    className="bg-flag-red disabled:opacity-40 disabled:cursor-not-allowed text-white px-4 py-2 rounded-lg text-sm flex items-center gap-2 transition-opacity"
+                    className="bg-flag-red disabled:opacity-40 disabled:cursor-not-allowed text-white px-2 py-2 rounded-lg text-sm flex items-center gap-2 transition-opacity"
                 >
                     <Send size={14}/>
                     {sendet ? "Wird gesendet..." : "Bewertung abschicken"}

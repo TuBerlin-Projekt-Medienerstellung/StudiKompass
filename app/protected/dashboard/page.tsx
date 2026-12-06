@@ -39,7 +39,7 @@ function MilestoneCard({
     children,
 }: MilestoneCardProps) {
     return (
-        <div className="rounded-2xl border border-border bg-card p-4">
+        <div className="rounded-2xl border border-border bg-card p-2">
             <div className="mb-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex min-w-0 items-center gap-3">
                     {fortschritt >= 100 ? (
@@ -92,10 +92,10 @@ export default async function DashboardPage() {
             .select("ects, note, gewichtung, benotet, abgeschlossen")
             .eq("user_id", user.id)
         : {data: []};
-        console.log(notenModule);
+        //console.log(notenModule);
 
     const gesamtschnitt = berechneGesamtschnitt(notenModule ?? []);
-    console.log("Gesamtschnitt:", gesamtschnitt);
+    //console.log("Gesamtschnitt:", gesamtschnitt);
     const urteil = berechneUrteil(gesamtschnitt);
 
     const {data: profile} = user
@@ -239,7 +239,7 @@ export default async function DashboardPage() {
 );
 
     return (
-        <div className="space-y-6 px-4 py-4 sm:px-6 lg:px-8">
+        <div className="space-y-6 px-2 py-4 sm:px-6 lg:px-8">
             <div>
                 <h1 className="text-2xl font-bold">Dein Fortschritt</h1>
                 <p className="text-sm text-muted-foreground">
@@ -251,8 +251,8 @@ export default async function DashboardPage() {
             initialTotalEcts={gesamtEcts}
             initialTargetGrade={profile?.target_grade ?? null}
             gesamtfortschrittCard={
-                <div className="rounded-2xl bg-flag-red p-4 text-white">
-                <div className="flex items-center justify-between gap-4">
+                <div className="rounded-2xl bg-flag-red p-2 text-white">
+                <div className="flex items-center justify-between gap-2">
                 <Award className="h-6 w-6" />
 
                     <h2 className="text-3xl font-bold">
@@ -277,7 +277,7 @@ export default async function DashboardPage() {
 
     ectsCard={
         <div className="flex flex-col justify-center rounded-2xl border border-border bg-card p-5">
-            <div className="flex items-center justify-between gap-4">
+            <div className="flex items-center justify-between gap-2">
                 <Shell className="h-6 w-6 text-flag-red" />
 
                 <div>
@@ -295,7 +295,7 @@ export default async function DashboardPage() {
 
     aktuellesSemesterCard={
         <div className="flex flex-col justify-center rounded-2xl border border-border bg-card p-5">
-            <div className="flex items-center justify-between gap-4">
+            <div className="flex items-center justify-between gap-2">
                 <Calendar className="h-6 w-6 text-flag-red" />
 
                 <div>
@@ -313,7 +313,7 @@ export default async function DashboardPage() {
 
     gesamtschnittCard={
         <div className="flex flex-col justify-center rounded-2xl border border-border bg-card p-5">
-            <div className="flex items-center justify-between gap-4">
+            <div className="flex items-center justify-between gap-2">
                 <TrendingUp className="h-6 w-6 text-flag-red" />
 
                 <div>
@@ -336,7 +336,7 @@ export default async function DashboardPage() {
     }
 
     aktuellesSemesterModule={
-    <section className="rounded-2xl border border-border p-4 bg-card sm:p-5">
+    <section className="rounded-2xl border border-border p-2 bg-card sm:p-5">
         <div className="mb-5 flex items-center justify-between">
             <h2 className="text-xl font-bold">Aktuelles Semester</h2>
 
@@ -349,7 +349,7 @@ export default async function DashboardPage() {
             {angezeigteModule.map((modul) => (
                 <div
                     key={modul.name}
-                    className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-4 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-start"
+                    className="flex flex-col gap-2 rounded-2xl border border-border bg-card p-2 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-start"
                 >
                     <div>
                         <h3 className="text-base font-medium text-gray-900 dark:text-white">
@@ -367,7 +367,7 @@ export default async function DashboardPage() {
                         </p>
 
                         <span
-                            className={`rounded-full px-4 py-1 text-sm ${
+                            className={`rounded-full px-2 py-1 text-sm ${
                                 modul.laufend
                                     ? "bg-blue-bell/30 text-blue-bell"
                                     : "bg-mint-leaf/30 text-mint-leaf"
@@ -382,7 +382,7 @@ export default async function DashboardPage() {
     </section>
 }
     naechstesSemesterModule={
-    <section className="rounded-2xl border border-border p-4 bg-card sm:p-5">
+    <section className="rounded-2xl border border-border p-2 bg-card sm:p-5">
         <div className="mb-5 flex items-center justify-between">
             <h2 className="text-xl font-bold">Nächstes Semester</h2>
 
@@ -395,7 +395,7 @@ export default async function DashboardPage() {
             {angezeigteModuleNaechstesSemester.map((modul) => (
                 <div
                     key={modul.name}
-                    className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-4 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-start"
+                    className="flex flex-col gap-2 rounded-2xl border border-border bg-card p-2 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-start"
                 >
                     <div>
                         <h3 className="text-base font-medium text-gray-900 dark:text-white">
@@ -412,7 +412,7 @@ export default async function DashboardPage() {
                             {modul.ects} ECTS
                         </p>
 
-                        <span className="rounded-full bg-gray-200 px-4 py-1 text-sm text-gray-700 dark:bg-gray-700 dark:text-gray-200">
+                        <span className="rounded-full bg-gray-200 px-2 py-1 text-sm text-gray-700 dark:bg-gray-700 dark:text-gray-200">
                             Nicht laufend
                         </span>
                     </div>

@@ -127,7 +127,7 @@ export default function ExtendedModulsuche() {
         if (matchedData.length > 0) {
             try {
                 const fetchedModules = await ladeModulBasisByIdsAction(matchedData);
-                console.log("Fetched Modules from Action:", fetchedModules);
+                //console.log("Fetched Modules from Action:", fetchedModules);
                 setDisplayModules(fetchedModules);
             } catch (error) {
                 console.error("Error fetching module details by IDs", error);
@@ -141,8 +141,8 @@ export default function ExtendedModulsuche() {
 
     return (
         <div className="flex flex-col gap-6">
-            <div className="bg-card border-y-2 border-x-4 border-border border-l-grey border-r-grey p-6 rounded-xl">
-                <form onSubmit={handleSearch} className="flex flex-col gap-4">
+            <div className="bg-card border-y-2 border-x-2 border-border border-l-grey border-r-grey p-6 rounded-xl">
+                <form onSubmit={handleSearch} className="flex flex-col gap-2">
                     <label className="block text-base font-semibold">
                         Erweiterte Modulsuche (Stichworte, Inhalte, Namen)
                     </label>
@@ -153,7 +153,7 @@ export default function ExtendedModulsuche() {
                             onChange={(e) => setQuery(e.target.value)}
                             placeholder={isLoadingDict ? "Lade Suchindex..." : "z.B. Data Science, 5071, Python..."}
                             disabled={isLoadingDict}
-                            className="w-full bg-zinc-200 dark:bg-zinc-800 border border-grey rounded-lg px-4 py-2 outline-none"
+                            className="w-full bg-zinc-200 dark:bg-zinc-800 border border-grey rounded-lg px-2 py-2 outline-none"
                         />
                         <button 
                             type="submit" 
@@ -167,7 +167,7 @@ export default function ExtendedModulsuche() {
             </div>
 
             {/* Render Results using existing ModulCard */}
-            <div className="w-full flex flex-col gap-4">
+            <div className="w-full flex flex-col gap-2">
                 {displayModules.map((modul, index) => (
                     <ModulCard
                         key={`${modul.id.value}-${index}`}

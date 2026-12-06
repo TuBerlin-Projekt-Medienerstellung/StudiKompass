@@ -10,7 +10,7 @@ export function Privacy_terms({ isOpen, onAccept, onDecline }: Privacy_termsProp
     if (!isOpen) return null;
 
     return (
-            <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm">
+            <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-2 backdrop-blur-sm">
                 <div className="bg-white dark:bg-zinc-900 w-full max-w-2xl rounded-2xl p-6 shadow-2xl flex flex-col max-h-[85vh]">
                     <div className="flex items-center gap-2 mb-4 shrink-0">
                         <AlertCircle className="size-5 text-red-600 shrink-0" />
@@ -119,13 +119,13 @@ export function Privacy_terms({ isOpen, onAccept, onDecline }: Privacy_termsProp
                 <div className="flex justify-end gap-3 pt-4 border-t border-border mt-auto">
                     <button 
                         onClick={onDecline}
-                        className="px-4 py-2 rounded-lg font-medium hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
+                        className="px-2 py-2 rounded-lg font-medium hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
                     >
                         Ablehnen
                     </button>
                     <button 
                         onClick={onAccept}
-                        className="px-4 py-2 rounded-lg font-medium bg-red-600 text-white hover:opacity-90 transition-opacity"
+                        className="px-2 py-2 rounded-lg font-medium bg-red-600 text-white hover:opacity-90 transition-opacity"
                     >
                         Akzeptieren
                     </button>

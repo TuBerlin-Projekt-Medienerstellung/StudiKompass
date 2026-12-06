@@ -350,7 +350,7 @@ const Page = () => {
 
         <div className="fixed bottom-4 right-4 z-50 flex flex-col gap-2">
             {vollesSemester && (
-               <div className={`rounded-lg border border-sandy-brown bg-warning-background px-4 py-3 text-dark-khaki shadow-lg transition-all
+               <div className={`rounded-lg border border-sandy-brown bg-warning-background px-2 py-3 text-dark-khaki shadow-lg transition-all
                                 duration-1000 ease-in-out ${vollesSemesterSichtbar ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"}`}>
                         Das {vollesSemester}. Semester überschreitet den empfohlenen Arbeitsaufwand.
                 </div>
@@ -358,7 +358,7 @@ const Page = () => {
             )}
 
             {richtigerTurnus && (
-                <div className={`rounded-lg border border-sandy-brown bg-warning-background px-4 py-3 text-dark-khaki shadow-lg transition-all
+                <div className={`rounded-lg border border-sandy-brown bg-warning-background px-2 py-3 text-dark-khaki shadow-lg transition-all
                                 duration-1000 ease-in-out ${richtigerTurnusSichtbar ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"}`}>
                         Achtung! Das Modul gehört in das {richtigerTurnus}. 
                 </div>
@@ -370,7 +370,7 @@ const Page = () => {
                 onDragStart={handleDragStart}
                 onDragEnd={handleDragEnd}>
             
-                <section className="flex flex-col gap-4 p-4 md:p-6">
+                <section className="flex flex-col gap-2 p-2 md:p-6">
                     {/* Responsive Header: auf Mobile etwas kleiner */}
                     <div className="flex flex-col gap-2">
                         <h1 className="text-3xl font-bold md:text-4xl">Studienplaner</h1>
@@ -379,7 +379,7 @@ const Page = () => {
                     <button
                         onClick={handle_Check}
                         disabled={checking}
-                        className="w-full sm:w-auto sm:self-end flex items-center justify-center gap-2 rounded-2xl border-2 border-border bg-card px-4 py-2.5 font-medium transition-all hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto shadow-sm"
+                        className="w-full sm:w-auto sm:self-end flex items-center justify-center gap-2 rounded-2xl border-2 border-border bg-card px-2 py-2.5 font-medium transition-all hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto shadow-sm"
                     >
                         {checking ? (
                             <>
@@ -412,10 +412,10 @@ const Page = () => {
                     </div>
 
                      {/* Buttons auf Mobile untereinander, auf Desktop nebeneinander */}
-                    <div className='flex flex-col gap-4 md:flex-row'>
+                    <div className='flex flex-col gap-2 md:flex-row'>
                         <button onClick={handleAddSemester}
                             disabled={semesterList.length >= 20 || semesterButtonsDisabled}
-                            className={`border-2 rounded-2xl border-dashed p-4 flex items-center justify-center px-6 py-4 md:w-5/6 w-full ${semesterList.length >= 20 || semesterButtonsDisabled
+                            className={`border-2 rounded-2xl border-dashed p-2 flex items-center justify-center px-6 py-4 md:w-5/6 w-full ${semesterList.length >= 20 || semesterButtonsDisabled
                                 ? 'opacity-50 cursor-not-allowed'
                                 : 'cursor-pointer'
                                 }`}>

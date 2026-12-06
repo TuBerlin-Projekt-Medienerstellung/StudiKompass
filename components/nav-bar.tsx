@@ -60,7 +60,7 @@ const NavBar = () => {
     }, [mobileOpen])
 
     return (
-        <nav className={`z-50 md:h-screen md:w-72 w-full px-4 p-4 flex flex-col md:border-r-2 border-border fixed bg-background 
+        <nav className={`z-50 md:h-screen md:w-72 w-full px-2 p-4 flex flex-col md:border-r-2 border-border fixed bg-background 
     transition-[height] duration-300 ease-in-out 
     ${mobileOpen ? "h-screen overflow-y-auto pb-8" : "h-16 overflow-hidden md:overflow-visible"}`}>
             <div className={`flex flex-col flex-1 min-h-0 ${mobileOpen ? "overflow-y-auto" : ""}`}>
@@ -114,7 +114,7 @@ const NavBar = () => {
                         {navBarLinks.map((link) => {
                             const isActive = pathname === link.path || pathname.startsWith(link.path + "/")
                             return <Link href={link.path}
-                                         className={`w-full flex flex-row gap-2 px-4 py-3 rounded-2xl transition-colors ${isActive ? "text-flag-red bg-flag-red/5 dark:bg-flag-red/10" : "text-foreground hover:bg-accent"}`}
+                                         className={`w-full flex flex-row gap-2 px-2 py-3 rounded-2xl transition-colors ${isActive ? "text-flag-red bg-flag-red/5 dark:bg-flag-red/10" : "text-foreground hover:bg-accent"}`}
                                          key={link.name}
                                          onClick={() => setMobileOpen(false)}
                             >

@@ -105,7 +105,7 @@ const ModulFeedback = ({modulName}: ModulFeedbackProps) => {
         <div className="flex flex-col">
             <button
                 onClick={handleAufklappen}
-                className="w-full flex items-center justify-between bg-[#E3E6EA] dark:bg-blue-bell rounded-xl px-4 py-3 hover:opacity-90 transition-opacity"
+                className="w-full flex items-center justify-between bg-[#E3E6EA] dark:bg-blue-bell rounded-xl px-2 py-3 hover:opacity-90 transition-opacity"
             >
                 <div className="flex items-center gap-3">
                     <div className="bg-black text-white rounded-full p-1.5">
@@ -130,7 +130,7 @@ const ModulFeedback = ({modulName}: ModulFeedbackProps) => {
                             {!schreibtBewertung && (
                                 <button
                                     onClick={() => setSchreibtBewertung(true)}
-                                    className="px-4 py-2 rounded-lg text-sm flex items-center gap-2 transition-colors bg-flag-red text-white"
+                                    className="px-2 py-2 rounded-lg text-sm flex items-center gap-2 transition-colors bg-flag-red text-white"
                                 >
                                     <Star size={14} fill="currentColor" />
                                     Bewertung schreiben
@@ -140,7 +140,7 @@ const ModulFeedback = ({modulName}: ModulFeedbackProps) => {
                         </div>
 
                         {fehler && (
-                            <p className="text-sm text-flag-red bg-flag-red/10 rounded-lg px-4 py-2">{fehler}</p>
+                            <p className="text-sm text-flag-red bg-flag-red/10 rounded-lg px-2 py-2">{fehler}</p>
                         )}
 
                         <FeedbackSummary

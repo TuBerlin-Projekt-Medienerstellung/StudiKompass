@@ -161,7 +161,7 @@ const SemesterModulCard = ({ modul, proWoche, onToggleAufwand, onDeleteModul, ch
         <div ref={setNodeRef} style={style}>
             <div
                 onClick={handleAusklappen}
-                className={`px-6 py-4 rounded-2xl border-x-4 border-y-2 border-flag-red flex flex-col gap-2 cursor-pointer bg-card transition-all duration-300 ${isOpen ? "shadow-md" : ""}`}>
+                className={`px-6 py-4 rounded-2xl border-x-2 border-y-2 border-flag-red flex flex-col gap-2 cursor-pointer bg-card transition-all duration-300 ${isOpen ? "shadow-md" : ""}`}>
 
                 {/* Eingeklappte Version des Moduls */}
                 <div className="flex w-full items-start gap-3">

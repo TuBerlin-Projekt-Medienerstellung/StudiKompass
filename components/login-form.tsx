@@ -33,7 +33,7 @@ export function LoginForm({
                 &larr; Zurück zur Startseite
             </Link>
             <div className="flex flex-col shadow-xl/30 p-6 rounded-2xl">
-                <header className="flex flex-col gap-4">
+                <header className="flex flex-col gap-2">
                     <div className="flex justify-start items-center gap-6">
                         <div className="relative size-12">
                             <Image src="/logo/Compass-dark.svg" fill alt="logo-navis" loading="eager"
@@ -51,12 +51,12 @@ export function LoginForm({
                         <h1 className="text-3xl font-bold">Anmelden</h1>
                         <p>Melde dich an, um deinen Studienplan zu verwalten</p>
                         <form onSubmit={handleLogin}>
-                            <div className="flex flex-col gap-4">
+                            <div className="flex flex-col gap-2">
 
                                 {/* Error Alert */}
                                 {error && (
                                     <div
-                                        className="flex items-start gap-3 rounded-xl border border-red-200 bg-red-50 dark:border-red-800 dark:bg-red-950/40 px-4 py-3">
+                                        className="flex items-start gap-3 rounded-xl border border-red-200 bg-red-50 dark:border-red-800 dark:bg-red-950/40 px-2 py-3">
                                         <AlertCircle className="mt-0.5 size-4 shrink-0 text-red-500"/>
                                         <p className="text-sm text-red-600 dark:text-red-400">{error}</p>
                                     </div>

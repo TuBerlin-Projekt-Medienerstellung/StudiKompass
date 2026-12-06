@@ -11,7 +11,7 @@ export default function DeleteAccount() {
 
     return (
         <div className=" p-6 rounded-xl border-2 bg-card text-card-foreground shadow-sm">
-            <CardHeader className="flex flex-row gap-4 p-0.5 md:justify-start ">
+            <CardHeader className="flex flex-row gap-2 p-0.5 md:justify-start ">
                 <Trash2 className="text-flag-red w-7 h-7 stroke-2"></Trash2>
                 <CardTitle className="text-xl font-bold">Konto löschen</CardTitle>
             </CardHeader>
@@ -30,8 +30,8 @@ export default function DeleteAccount() {
             </Button>
 
             {isOpen && (
-                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-                    <div className="bg-card border border-border p-6 rounded-xl max-w-md w-full shadow-lg flex flex-col gap-4 animate-in fade-in zoom-in-95">
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-2">
+                    <div className="bg-card border border-border p-6 rounded-xl max-w-md w-full shadow-lg flex flex-col gap-2 animate-in fade-in zoom-in-95">
                         <h3 className="text-lg font-bold text-card-foreground">
                             Bist du dir absolut sicher?
                         </h3>

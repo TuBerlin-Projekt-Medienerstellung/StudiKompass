@@ -135,7 +135,7 @@ export default function MosesModulsuche({ studiengangId }: Props) {
     ];
 
     return (
-        <div className="flex w-full min-w-0 flex-col gap-4 overflow-hidden">
+        <div className="flex w-full min-w-0 flex-col gap-2 overflow-hidden">
             {/* Filter-Buttons
                 Erster Klick → löst Server Action aus
                 Weitere Klicks → nur lokaler Filter */}
@@ -144,7 +144,7 @@ export default function MosesModulsuche({ studiengangId }: Props) {
                     <button
                         key={btn.value}
                         onClick={() => handleFilterClick(btn.value)}
-                        className={`min-w-0 rounded-2xl border-2 px-2 py-2 text-xs font-medium transition-colors sm:px-4 sm:text-sm lg:text-base ${filter === btn.value
+                        className={`min-w-0 rounded-2xl border-2 px-2 py-2 text-xs font-medium transition-colors sm:px-2 sm:text-sm lg:text-base ${filter === btn.value
                                 ? "bg-flag-red text-white border-flag-red"
                                 : "bg-white dark:bg-card text-black dark:text-white border-gray-200 hover:border-flag-red"
                             }`}
@@ -187,7 +187,7 @@ export default function MosesModulsuche({ studiengangId }: Props) {
 
             {/* Modulliste — nur sichtbar wenn geladen und nicht am laden */}
             {!laden && geladen && (
-                <div className="w-full min-w-0 flex flex-col gap-4">
+                <div className="w-full min-w-0 flex flex-col gap-2">
                     {gefilterteModule.length === 0 ? (
                         <p className="text-center opacity-50 py-10">
                             Keine Module gefunden.

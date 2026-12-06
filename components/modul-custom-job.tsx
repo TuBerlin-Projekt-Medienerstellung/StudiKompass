@@ -27,7 +27,7 @@ export default function ModulCustomJob({ formData, setFormData }: Props) {
             <div className="flex flex-col gap-6">
                 <div className="flex gap-2 flex-col">
                     <p className="font-bold text-[14px]">Name</p>
-                    <div className="flex px-4 py-3 border-y-2 border-x-2 rounded-lg">
+                    <div className="flex px-2 py-3 border-y-2 border-x-2 rounded-lg">
                         <input
                             className="w-full outline-none"
                             placeholder="Wie heißt dein Job?"
@@ -40,7 +40,7 @@ export default function ModulCustomJob({ formData, setFormData }: Props) {
                 <div className="flex gap-2 flex-col md:flex-row">
                     <div>
                         <p className="font-bold text-[14px]">Stunden pro Woche</p>
-                        <div className="flex px-4 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between">
+                        <div className="flex px-2 py-3 border-y-2 border-x-2 rounded-lg w-full justify-between">
                             <input
                                 className="flex-1 appearance-none leading-none outline-none w-full outline-none"
                                 type="number"
@@ -53,7 +53,7 @@ export default function ModulCustomJob({ formData, setFormData }: Props) {
 
                 <div className="flex gap-2 flex-col">
                     <p className="font-bold text-[14px]">Beschreibung</p>
-                    <div className="flex px-4 py-3 border-y-2 border-x-2 rounded-lg">
+                    <div className="flex px-2 py-3 border-y-2 border-x-2 rounded-lg">
                         <input
                             className="w-full outline-none"
                             placeholder="Hier kannst du deinen Job beschreiben"

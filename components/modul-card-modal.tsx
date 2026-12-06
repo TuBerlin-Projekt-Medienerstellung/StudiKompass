@@ -86,7 +86,7 @@ const ModulCardModal = ({
                     <h1 className="font-bold md:text-2xl text-xl">
                         {name}
                     </h1>
-                    <div className="flex flex-row justify-items-start gap-4">
+                    <div className="flex flex-row justify-items-start gap-2">
                         <p className="text-flag-red">
                             {leistungspunkte} ECTS
                         </p>
@@ -109,7 +109,7 @@ const ModulCardModal = ({
                     </p>
                 </div>
                 <div className="flex flex-col justify-between gap-2 md:flex-row">
-                    <div className="bg-stone-grey flex border-2 rounded-xl w-full items-center p-4 flex-col">
+                    <div className="bg-stone-grey flex border-2 rounded-xl w-full items-center p-2 flex-col">
                         <p>
                         Arbeitsaufwand 
                         </p>
@@ -117,7 +117,7 @@ const ModulCardModal = ({
                             {modul.modulArt}
                         </p>
                     </div>
-                    <div className="bg-stone-grey flex border-2 rounded-xl w-full items-center p-4 flex-col">
+                    <div className="bg-stone-grey flex border-2 rounded-xl w-full items-center p-2 flex-col">
                         <p>
                             Angebot
                         </p>
@@ -126,7 +126,7 @@ const ModulCardModal = ({
                         </p>
                         
                     </div>
-                    <div className="bg-stone-grey flex border-2 rounded-xl w-full items-center p-4 flex-col">
+                    <div className="bg-stone-grey flex border-2 rounded-xl w-full items-center p-2 flex-col">
                         <p>
                             Prüfungsform
                         </p>
@@ -141,7 +141,7 @@ const ModulCardModal = ({
                         {/* Imma make it so it shows what modules are already in ther user's planner */}
                         <button
                         onClick={() => setChecked(!checked)}
-                        className={`flex px-4 py-2 rounded-lg md:flex-1 justify-center ${
+                        className={`flex px-2 py-2 rounded-lg md:flex-1 justify-center ${
                         checked
                         ? 'bg-stone-grey text-black'
                         : 'bg-mint-leaf text-white'
@@ -152,12 +152,12 @@ const ModulCardModal = ({
                             }
                         </button>
                         <Link href={modul.link}
-                            className="bg-flag-red text-white px-4 py-2 rounded-lg flex items-center justify-center gap-2 md:w-auto">
+                            className="bg-flag-red text-white px-2 py-2 rounded-lg flex items-center justify-center gap-2 md:w-auto">
                             zu Moses
                             <SquareArrowOutUpRight/>
                         </Link>
                     </div>
-                    <button className="bg-blue-bell text-white px-4 py-2 rounded-lg w-full">
+                    <button className="bg-blue-bell text-white px-2 py-2 rounded-lg w-full">
                     Modul bewerten
                 </button>
                 </div>

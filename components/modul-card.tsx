@@ -138,7 +138,7 @@ const ModulCard = (props: modulInfo & {
         : "border-l-flag-red border-r-flag-red";
 
     return (
-        <div className={`w-full min-w-0 flex flex-col border-y-2 border-x-4 border-border ${moduleBorderClass} bg-background dark:bg-card rounded-xl px-4 sm:px-6 pt-4 transition-all duration-700 ${open ? "pb-6" : "pb-4"}`}>
+        <div className={`w-full min-w-0 flex flex-col border-y-2 border-x-2 border-border ${moduleBorderClass} bg-background dark:bg-card rounded-xl px-2 sm:px-6 pt-4 transition-all duration-700 ${open ? "pb-6" : "pb-4"}`}>
             <header className="flex w-full items-start justify-between gap-3">
                 <div className="flex min-w-0 flex-1 gap-3">
                     <button 
@@ -206,7 +206,7 @@ const ModulCard = (props: modulInfo & {
                             <div className="md:hidden">
                                 <button
                                     onClick={() => setShowLernergebnisse(!showLernergebnisse)}
-                                    className="w-full rounded-xl bg-[#E3E6EA] dark:bg-card border-2 border-border px-4 py-3 text-left"
+                                    className="w-full rounded-xl bg-[#E3E6EA] dark:bg-card border-2 border-border px-2 py-3 text-left"
                                 >
                                     <div className="flex items-center justify-between">
                                         <div className="flex items-center gap-3">
@@ -244,7 +244,7 @@ const ModulCard = (props: modulInfo & {
                             {detailBoxen.map((detail, index) => (
                                 <div
                                     key={index}
-                                    className="bg-[#E3E6EA] dark:bg-[#16081f] flex border-2 border-border rounded-xl w-full items-center p-4 flex-col text-center"
+                                    className="bg-[#E3E6EA] dark:bg-[#16081f] flex border-2 border-border rounded-xl w-full items-center p-2 flex-col text-center"
                                 >
                                     <span>{detail.name}</span>
                                     <p className="font-bold">{detail.value}</p>
@@ -257,7 +257,7 @@ const ModulCard = (props: modulInfo & {
                                 <button
                                     onClick={() => !imPlaner && setPlannerOpen(!plannerOpen)}
                                     disabled={!details || imPlaner}
-                                    className={`w-full bg-foreground text-background px-4 py-2.5 rounded-xl flex items-center justify-between gap-2 transition-colors dark:bg-[#35AE80] ${(!details || imPlaner) ? "opacity-50 cursor-not-allowed" : "hover:opacity-90"
+                                    className={`w-full bg-foreground text-background px-2 py-2.5 rounded-xl flex items-center justify-between gap-2 transition-colors dark:bg-[#35AE80] ${(!details || imPlaner) ? "opacity-50 cursor-not-allowed" : "hover:opacity-90"
                                         }`}
                                 >
                                     <div className="flex items-center gap-2">
@@ -331,13 +331,13 @@ const ModulCard = (props: modulInfo & {
                                         href={details.link}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="shrink-0 bg-flag-red text-white px-4 py-2.5 rounded-xl flex items-center justify-center gap-2 whitespace-nowrap"
+                                        className="shrink-0 bg-flag-red text-white px-2 py-2.5 rounded-xl flex items-center justify-center gap-2 whitespace-nowrap"
                                     >
                                         zu Moses
                                         <SquareArrowOutUpRight className="justify-self-end shrink-0" />
                                     </Link>
                                 ) : (
-                                    <span className="shrink-0 bg-gray-300 text-white px-4 py-2.5 rounded-xl flex items-center justify-center gap-2 opacity-50 cursor-not-allowed whitespace-nowrap">
+                                    <span className="shrink-0 bg-gray-300 text-white px-2 py-2.5 rounded-xl flex items-center justify-center gap-2 opacity-50 cursor-not-allowed whitespace-nowrap">
                                         zu Moses
                                         <SquareArrowOutUpRight className="shrink-0" />
                                     </span>

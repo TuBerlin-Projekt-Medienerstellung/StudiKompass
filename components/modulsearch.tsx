@@ -16,7 +16,7 @@ export default function ModulSearch({modules, query, onQueryChange}:Props){
         m.name?.toLowerCase().includes(query.toLowerCase())
         )
     return(
-        <div className="bg-card border-y-2 border-x-4 border-border border-l-mint-leaf border-r-mint-leaf p-6 rounded-xl">
+        <div className="bg-card border-y-2 border-x-2 border-border border-l-mint-leaf border-r-mint-leaf p-6 rounded-xl">
             <div className="space-y-4">
                 <label className="block text-base font-semibold text-black dark:text-white mb-2">
                     Suche nach deinem Modul
@@ -39,7 +39,7 @@ export default function ModulSearch({modules, query, onQueryChange}:Props){
                                     setSelected(null) // wenn der User wieder tippt, Auswahl zurücksetzen
                                 }}
                                 placeholder="Modulsuche.."
-                                className="w-full bg-zinc-200 dark:bg-zinc-800 border border-grey text-black dark:text-white rounded-lg px-4 py-2 outline-hidden"
+                                className="w-full bg-zinc-200 dark:bg-zinc-800 border border-grey text-black dark:text-white rounded-lg px-2 py-2 outline-hidden"
                             />
                         </form>
 
@@ -57,7 +57,7 @@ export default function ModulSearch({modules, query, onQueryChange}:Props){
                                                 onQueryChange(m.name);   // Input zeigt den Namen
                                                 setSelected({id: String(m.id), name: displayName}) // merkt sich die Auswahl für handleSave
                                             }}
-                                            className="px-4 py-2 cursor-pointer hover:bg-zinc-100 dark:hover:bg-zinc-700"
+                                            className="px-2 py-2 cursor-pointer hover:bg-zinc-100 dark:hover:bg-zinc-700"
                                         >
                                             {displayName}
                                         </li>

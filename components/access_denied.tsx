@@ -12,8 +12,8 @@ export default function AccessDenied() {
         You do not have permission to view this directory. Please verify your account privileges.
       </p>
 
-      <div className="flex flex-col sm:flex-row items-center gap-4">
-        <span className="font-mono text-sm bg-gray-100 text-gray-600 py-2 px-4 rounded-md">
+      <div className="flex flex-col sm:flex-row items-center gap-2">
+        <span className="font-mono text-sm bg-gray-100 text-gray-600 py-2 px-2 rounded-md">
           Status: 403 / UNAUTHORIZED
         </span>
         <Link href ={'/protected/settings'} className="font-semibold text-sm bg-black text-white py-2 px-6 rounded-md hover:bg-gray-800 transition-colors">
